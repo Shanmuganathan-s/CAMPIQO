@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#2563EB</color>
+    <color name="colorPrimaryDark">#1E40AF</color>
+    <color name="colorAccent">#14B8A6</color>
+    <color name="camptrade_primary">#2563EB</color>
+    <color name="camptrade_surface">#FFFFFF</color>
+    <color name="camptrade_text">#111827</color>
+    <color name="camptrade_muted">#4B5563</color>
+</resources>

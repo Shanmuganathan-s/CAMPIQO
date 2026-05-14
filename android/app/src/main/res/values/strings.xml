@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CampTrade</string>
+    <string name="title_activity_main">CampTrade</string>
+    <string name="package_name">com.camptrade.app</string>
+    <string name="custom_url_scheme">com.camptrade.app</string>
+    <string name="loading_message">Loading your campus marketplace...</string>
+    <string name="offline_title">You are offline</string>
+    <string name="offline_message">CampTrade needs an internet connection to load products, checkout, chat, and account features.</string>
+    <string name="page_load_error">CampTrade could not load. Server returned %1$d %2$s.</string>
+    <string name="retry">Retry</string>
+</resources>
